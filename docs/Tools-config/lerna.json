@@ -1,0 +1,12 @@
+// lerna 是一个优化使用 git 和 npm 管理多包存储库工作流的工具。
+// 此文件为 lerna 的配置文件
+// 如有疑问可查询，[中文文档](https://juejin.cn/post/7136925215388499998)，[英文文档](https://lerna.js.org/docs/introduction)
+// 例如：
+// {
+//     "lerna": "2.0.0-rc.5",
+//     "packages": [
+//       "packages/*"
+//     ],
+//     "version": "0.0.0"
+//   }
+  

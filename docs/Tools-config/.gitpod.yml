@@ -1,0 +1,13 @@
+# 在处理项目时，需要花费大量时间来切换项目和分支之间的上下文，设置开发环境，或者只是等待构建完成。
+# 为了减少这些时间和精力，Gitpod为开发人员的GitHub项目提供了一次性的，可随时编程的开发环境。
+# 例如：
+# tasks:
+#   - command: gp await-port 3000 && sleep 3 && gp preview $(gp url 3000)
+#   - init: npm install
+#     command: npm run dev
+# ports:
+#   - port: 3000
+#     onOpen: ignore
+# vscode:
+#   extensions:
+#     - sysoev.language-stylus@1.11.0:xX39oruAJ5UQzTNVRdbBaQ==

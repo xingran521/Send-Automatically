@@ -1,0 +1,10 @@
+# 当执行 npm publish 命令时，npm 会打包当前目录下的文件，
+# 同时会根据 .gitignore，.npmignore 和 package.json 中的 “files” 属性来决定忽略掉哪些文件和要包括哪些文件。
+# 如果你的项目中没有使用.npmignore文件，那么它默认匹配的是.gitignore中的规则以及一些额外的默认配置。
+# 可是如果你在项目中添加了.npmignore文件，.gitignore中的规则就会被忽略，而且这时候你还需要维护两份儿规则文件
+# 例如：
+# .eslintignore
+# .eslintrc
+# .github
+# .gitignore
+# .travis.yml

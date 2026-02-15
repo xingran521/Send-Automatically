@@ -1,0 +1,12 @@
+# 编辑器代码规范配置文件，几乎所有的主流 IDE 和编辑器中复用了
+# 例如；
+# ## IDE-independent coding style via EditorConfig: https://editorconfig.org/
+
+# root = true
+
+# [*]
+# indent_style = space
+# indent_size = 4
+# charset = utf-8
+# trim_trailing_whitespace = true
+# insert_final_newline = true

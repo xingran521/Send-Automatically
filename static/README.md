@@ -1,0 +1,1 @@
+# 此文件夹用于储存第三方静态资源（例如jquery.js, bootstrap.css等）

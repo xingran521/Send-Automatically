@@ -1,0 +1,11 @@
+// CodeSandbox的配置文件
+// 这是一个浏览器端的沙盒运行环境，支持多种流行的构建模板，例如 create-react-app 、 vue-cli 、 parcel 等等。 
+// 可以用于快速原型开发、DEMO 展示、Bug 还原等等. 相似的产品有很多，例如 codepen 、 JSFiddle 、 WebpackBin (已废弃).
+// CodeSandbox 则更加强大，可以视作是浏览器端的 Webpack 运行环境, 甚至在 V3 版本已经支持 VsCode 模式，支持 Vscode 的插件和 Vim 模式、还有主题.
+// 如若有疑问可尝试查看[官方文档教程](https://codesandbox.io/docs/learn/browser-sandboxes/configuration), [中文介绍](https://segmentfault.com/a/1190000018702658)
+// 例如：
+// {
+//     "template": "node",
+//     "node": "16"
+//   }
+  
